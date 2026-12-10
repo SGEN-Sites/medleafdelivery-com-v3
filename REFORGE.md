@@ -3,7 +3,7 @@
 - Source: (not recorded)
 - Preview: https://sgen-sites.github.io/medleafdelivery-com-v3/
 - Repo: https://github.com/SGEN-Sites/medleafdelivery-com-v3
-- Built: 2026-12-10T07:58:07.118Z
+- Built: 2026-12-10T08:01:24.557Z
 - Gate: NOT-READY  (14 pass / 5 fail / 10 unproven)
 
 Every publish is one commit in this repo. Nothing is force-pushed, so each edit is
